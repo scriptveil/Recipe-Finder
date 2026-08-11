@@ -61,3 +61,4 @@ your web app config into `.env`.
 - [`AI_ASSISTANCE.md`](./AI_ASSISTANCE.md) — how AI helped at each stage
 - [`IMPROVEMENTS.md`](./IMPROVEMENTS.md) — specific bugs/awkward code I caught
   and fixed after reviewing the AI-generated output
+"# Recipe-Finder" 

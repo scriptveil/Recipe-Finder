@@ -1,0 +1,75 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.9rem 1.5rem;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.app-header__nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.app-header__nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.app-header__nav a:hover {
+  color: var(--olive);
+}
+
+.app-header__brand {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--olive-dark) !important;
+}
+
+.app-header__search {
+  flex: 1;
+  max-width: 360px;
+}
+
+.app-header__search input {
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: var(--paper);
+}
+
+.app-header__search input:focus {
+  outline: 2px solid var(--mustard);
+  outline-offset: 1px;
+}
+
+.app-header__account {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.app-header__account a,
+.app-header__account button {
+  background: none;
+  border: 1px solid var(--line);
+  padding: 0.4rem 0.8rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.app-header__email {
+  color: var(--ink-soft);
+}
